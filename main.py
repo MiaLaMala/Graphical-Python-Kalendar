@@ -1,3 +1,4 @@
+#!/usr/bin/env python3.12
 """
 ICS Kalender mit GUI - Python OOP
 Autor: BBW Azubi Projekt

@@ -114,6 +114,8 @@ Damit lässt sich der Kalender direkt in Google Calendar, Apple Calendar oder Ou
 
 **GUI öffnet sich nicht** – Stelle sicher, dass eine grafische Oberfläche verfügbar ist. Test mit `python3 -m tkinter` öffnet ein kleines Testfenster.
 
+**macOS: Fenster ist leer, nur Scrollbar sichtbar** – Apples System-Python (`/usr/bin/python3`) ist gegen das veraltete Tk 8.5 gelinkt, das `ttk`-Widgets auf modernem macOS fehlerhaft rendert. Nutze stattdessen ein Python mit Tk 8.6+ (z. B. via Homebrew: `brew install python-tk@3.12`) und starte die App mit `python3.12 main.py`. Prüfen lässt sich die Tk-Version mit `python3 -c "import tkinter; print(tkinter.TkVersion)"`.
+
 **Ungültiges Datumsformat** – Führende Nullen nicht vergessen: `05.03.2026`, nicht `5.3.2026`.
 
 ---
